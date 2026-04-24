@@ -1222,7 +1222,7 @@
     background: var(--bs-dark);
 }
 .footer .footer-item a {
-    line-height: 30px;
+    line-height: 32px;
     color: var(--bs-white);
     transition: 0.5s;
 }
