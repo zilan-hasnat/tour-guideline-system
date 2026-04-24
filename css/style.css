@@ -20,7 +20,7 @@
     right: 30px;
     bottom: 30px;
     display: flex;
-    width: 45px;
+    width: 46px;
     height: 45px;
     align-items: center;
     justify-content: center;
@@ -80,7 +80,7 @@
 }
 
 .btn.btn-light:hover {
-    box-shadow: inset 300px 0 0 0 var(--bs-primary);
+    box-shadow: inset 300px 0 0 1 var(--bs-primary);
     color: var(--bs-light) !important;
 }
 
@@ -104,7 +104,7 @@
     content: "";
     width: 50px;
     position: absolute;
-    top: 50%;
+    top: 51%;
     right: 0;
     transform: translateY(-50%);
     margin-right: -50px;
@@ -157,7 +157,7 @@
     font-family: 'Roboto', sans-serif;
     position: relative;
     padding: 35px 15px;
-    color: var(--bs-white) !important;
+    color: var(--bs-offswhite) !important;
     font-size: 17px;
     font-weight: 400;
     outline: none;
